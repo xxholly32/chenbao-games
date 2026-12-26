@@ -1,0 +1,17 @@
+{
+  "name": "@chenbao/island",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "npm run build && npm run preview",
+    "lan": "npm run build && npm run preview -- --lan",
+    "preview": "node ../../packages/toolkit/serve.mjs 5198",
+    "test": "node tests/rules.mjs",
+    "test:e2e": "npm run build && node tests/dice.mjs && node tests/motion.mjs && node tests/ipad.mjs"
+  },
+  "devDependencies": {
+    "@chenbao/toolkit": "*"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@chenbao/toolkit",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./build.mjs",
+    "./offline": "./offline.mjs",
+    "./testing": "./testing.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.10",
+    "playwright-core": "^1.56.1",
+    "qrcode-terminal": "0.12.0"
+  }
+}

@@ -1,0 +1,66 @@
+#boot {
+  position: fixed;
+  z-index: 12;
+  inset: 0;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  background: radial-gradient(ellipse at 50% 46%, #23af9e, #086862 68%);
+  color: #fff8cd;
+  gap: 0.6rem;
+}
+#boot[hidden],
+body:not(.home) #install {
+  display: none;
+}
+#boot img {
+  border-radius: 25%;
+  box-shadow: 0 0.4rem 0.8rem #00403066;
+}
+#boot strong {
+  font:
+    bold 2.3rem KaiTi,
+    'Kaiti SC',
+    serif;
+}
+#boot span {
+  font-size: 0.96rem;
+}
+#install {
+  position: absolute;
+  bottom: max(3%, env(safe-area-inset-bottom));
+  right: 3%;
+  font-size: max(14px, 0.82rem);
+  color: #08594e;
+  padding: 0.32rem 0.8rem;
+  background: #fff9dde8;
+  border: 2px solid #fffbd2;
+  border-radius: 2rem;
+  box-shadow: 0 0.14rem 0.28rem #28544655;
+  min-height: 38px;
+}
+#install:before {
+  content: 'i';
+  display: inline-block;
+  font: bold 1em/1.28 Georgia;
+  width: 1.28em;
+  border-radius: 50%;
+  background: #067c6d;
+  color: white;
+  margin-right: 0.32em;
+}
+#cache-info {
+  color: #067c6d;
+}
+@media (max-aspect-ratio: 5/6) {
+  #chapters {
+    bottom: auto;
+  }
+  #install {
+    top: calc(3.24rem + max(2.5%, env(safe-area-inset-top)));
+    bottom: auto;
+    right: 3%;
+    font-size: 0.78rem;
+    min-height: 2.3rem;
+  }
+}

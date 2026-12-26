@@ -1,0 +1,20 @@
+{
+  "name": "@chenbao/xiangqi",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "npm run build && npm run preview",
+    "lan": "npm run build && npm run preview -- --lan",
+    "preview": "node ../../packages/toolkit/serve.mjs 5188",
+    "test": "node tests/rules.mjs",
+    "test:e2e": "npm run build && node tests/basics.mjs && node tests/advanced.mjs && node tests/ipad.mjs"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@chenbao/toolkit": "*"
+  }
+}

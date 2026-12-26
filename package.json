@@ -1,0 +1,25 @@
+{
+  "name": "chenbao-games",
+  "repository": "github:xxholly32/chenbao-games",
+  "private": true,
+  "license": "MIT",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev:xiangqi": "npm run dev -w @chenbao/xiangqi",
+    "dev:island": "npm run dev -w @chenbao/island",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm test --workspaces",
+    "test:e2e": "npm run test:e2e --workspaces --if-present",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}

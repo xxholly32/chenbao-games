@@ -1,0 +1,225 @@
+/* A full pose from the Blender render, selected by row and angle or phase. */
+.figure {
+  display: block;
+  pointer-events: none;
+  background-size: 1200% 500%;
+  background-repeat: no-repeat;
+}
+.pet0 {
+  background-image: url('assets/figure0.webp');
+}
+.pet1 {
+  background-image: url('assets/figure1.webp');
+}
+.pet2 {
+  background-image: url('assets/figure2.webp');
+}
+.pet3 {
+  background-image: url('assets/figure3.webp');
+}
+.roster .avatar {
+  position: relative;
+  flex: none;
+}
+.roster .figure {
+  position: absolute;
+  width: 143%;
+  height: 143%;
+  left: -21.5%;
+  bottom: -20%;
+}
+.portrait .live .figure {
+  width: 154%;
+  height: 154%;
+  left: -27%;
+  bottom: -25%;
+}
+.roster .avatar:before {
+  content: '';
+  position: absolute;
+  left: 17%;
+  right: 17%;
+  bottom: -10%;
+  height: 18%;
+  border-radius: 100%;
+  background: radial-gradient(ellipse, #52374252, transparent 70%);
+}
+.pawns {
+  position: absolute;
+  inset: 0 0 1.73rem;
+  z-index: 1;
+  pointer-events: none;
+}
+.corner .pawns {
+  bottom: 1.89rem;
+}
+.pawn,
+.walker {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 0;
+  font-size: 4.92rem;
+  pointer-events: none;
+}
+.corner .pawn {
+  font-size: 5.25rem;
+}
+.pawn .figure,
+.walker .figure {
+  width: 1em;
+  height: 1em;
+  position: absolute;
+  left: -0.5em;
+  bottom: -0.08em;
+  filter: drop-shadow(0 0.02em 0.017em #5b392c47);
+}
+.pawn:before,
+.walker:before {
+  content: '';
+  position: absolute;
+  bottom: -0.043em;
+  left: -0.235em;
+  width: 0.47em;
+  height: 0.115em;
+  border-radius: 50%;
+  background: linear-gradient(#fff6, var(--accent) 65%);
+  background-color: var(--accent);
+  border: 1px solid #fff9e8;
+  box-sizing: border-box;
+  box-shadow:
+    0 0.018em var(--accent),
+    0 0.04em 0.04em #66321780;
+}
+.pawn.active:before {
+  box-shadow:
+    0 0.015em var(--accent),
+    0 0.017em 0 0.029em #ffbc21,
+    0 0.038em 0.035em 0.012em #66271977;
+}
+.pawns[data-count='2'] .pawn {
+  left: 26%;
+  font-size: 4.15rem;
+}
+.pawns[data-count='2'] .pawn + .pawn {
+  left: 74%;
+}
+.pawns:is([data-count='3'], [data-count='4']) .pawn {
+  left: 27%;
+  font-size: 2.58rem;
+}
+.pawns:is([data-count='3'], [data-count='4']) .pawn:nth-last-child(1),
+.pawns[data-count='4'] .pawn:nth-child(2) {
+  left: 73%;
+}
+.pawns:is([data-count='3'], [data-count='4']) .pawn:nth-last-child(n + 3) {
+  bottom: 47%;
+}
+.pawns[data-count='3'] .pawn:first-child {
+  left: 50%;
+}
+.pawns[data-count='3'] .pawn {
+  font-size: 2.82rem;
+}
+.corner .pawns:is([data-count='3'], [data-count='4']) .pawn {
+  font-size: 2.87rem;
+}
+.tile.occupied {
+  z-index: 2;
+}
+.tile.occupied .place,
+.tile.occupied.lot .money {
+  visibility: hidden;
+}
+.tile:is(.occupied, .passing) strong {
+  position: absolute;
+  bottom: 0.24rem;
+  left: 0;
+  right: 0;
+  justify-content: center;
+}
+.tile.occupied .flag {
+  transform: scale(0.83);
+  transform-origin: top left;
+}
+.tile.occupied .flag b {
+  display: none;
+}
+.walker {
+  left: 0;
+  top: 0;
+  bottom: auto;
+  z-index: 12;
+  will-change: transform;
+}
+.walker:before {
+  background: radial-gradient(ellipse, #5427118c, #59321749 54%, transparent 72%);
+  border: 0;
+  box-shadow: none;
+}
+.walker .figure {
+  filter: drop-shadow(0 0.025em 0.017em #48291655) drop-shadow(0 0 0.015em white);
+}
+.walker.flying:before {
+  display: none;
+}
+.walker .airplane {
+  position: absolute;
+  width: 0.92em;
+  height: 0.92em;
+  left: -0.51em;
+  top: -0.34em;
+  transform: scaleX(-1);
+}
+.in-transit .pawn.active {
+  visibility: hidden;
+}
+.tile.passing {
+  outline: 0.2rem solid #fff7ab;
+  outline-offset: -0.16rem;
+  box-shadow:
+    0 0 0.2rem 0.16rem #ffab0c,
+    0 0 0.83rem 0.3rem #ffe562,
+    inset 0 0 1.2rem 0.36rem #ffd050;
+  z-index: 3;
+}
+.tile.passing .place,
+.tile.passing.lot .money {
+  visibility: hidden;
+}
+.roll-shade .readout {
+  position: absolute;
+  top: calc(50% + 6.25rem);
+  font-size: 1.4rem;
+  padding: 0.48rem 1.18rem;
+  font-weight: 900;
+  color: white;
+  background: #0e4968ed;
+  border: 0.135rem solid #fff;
+  border-radius: 3rem;
+  box-shadow: 0 0.17rem 0.33rem #00273755;
+  animation: appear 0.16s both;
+}
+.readout b,
+.step b {
+  color: #ffe457;
+  font-variant-numeric: tabular-nums;
+}
+.step {
+  position: relative;
+  gap: 0.58rem;
+  margin-bottom: 1.35rem;
+}
+.step .face {
+  margin-left: 0;
+}
+.step .counter {
+  min-width: 6.4rem;
+  text-align: center;
+  font-size: 1.23rem;
+}
+.step img {
+  height: 2.4rem;
+  width: 2.4rem;
+}

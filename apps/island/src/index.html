@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#087fa6" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="环岛小富翁" />
+    <link rel="icon" href="assets/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <title>环岛小富翁</title>
+    <link rel="stylesheet" href="game.css" />
+  </head>
+  <body>
+    <div id="viewport">
+      <main id="table" aria-label="环岛小富翁">
+        <section id="board" aria-label="顺时针环岛棋盘">
+          <div id="lagoon" aria-label="环岛小富翁">
+            <div class="glint"></div>
+            <div class="glint"></div>
+            <div class="glint"></div>
+            <div id="controls" aria-live="polite"></div>
+          </div>
+        </section>
+        <header id="bar"></header>
+        <section id="panel"></section>
+      </main>
+    </div>
+    <dialog id="dialog" aria-labelledby="heading"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <noscript>请允许 Safari 使用 JavaScript 来玩环岛小富翁。</noscript>
+    <script src="game.js"></script>
+  </body>
+</html>

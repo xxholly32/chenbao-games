@@ -1,0 +1,38 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.log
+*.zip
+*.tar
+*.tar.gz
+
+# Local deployments, credentials, devices and save exports
+.local/
+.openai/
+.env
+.env.*
+.wifi-*
+.island-key
+*QR*.png
+*qr*.png
+*扫码*.png
+象棋小侠-*.json
+
+# Artwork intermediates and local previews
+render/
+preview/
+预览/
+qa-ipad*/
+ipad-pwa/
+*.blend1
+__pycache__/
+*.mp4
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

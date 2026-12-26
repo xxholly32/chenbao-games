@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>象棋小侠 · 跟着果果学象棋</title>
+    <meta name="theme-color" content="#086862" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="象棋小侠" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png" />
+    <link rel="icon" href="assets/icon-192.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="game.css" />
+  </head>
+  <body class="home">
+    <div id="boot" hidden>
+      <img width="132" height="132" src="assets/icon-192.png" alt="" /><strong>象棋小侠</strong
+      ><span>正在打开棋盘…</span>
+    </div>
+    <main>
+      <header>
+        <h1><i>帅</i><span>象棋</span><b>小侠</b></h1>
+        <nav>
+          <button id="player" title="登录或切换小棋手"><i></i><span></span></button>
+          <div class="score" aria-label="已通过关卡">
+            <i data-icon="star"></i><strong id="stars">0</strong><small>/ 38 关</small>
+          </div>
+          <button id="levels"><i data-icon="map"></i><span>全部关卡</span></button>
+          <button id="sound" aria-label="关闭声音"></button>
+        </nav>
+      </header>
+      <section id="world" aria-label="初级闯关地图"></section>
+      <section id="board" aria-label="中国象棋棋盘">
+        <canvas></canvas>
+        <div class="grid"></div>
+      </section>
+      <div id="chapters" role="group" aria-label="选择章节"></div>
+      <aside>
+        <div class="mascot"><img src="assets/panda.webp" alt="小熊猫教练果果" draggable="false" /></div>
+        <section id="island" class="paper">
+          <div class="ribbon"><span>初级闯关</span></div>
+          <h3></h3>
+          <p></p>
+          <div id="pair"></div>
+        </section>
+        <button id="play" class="action"></button>
+        <section id="card" class="paper">
+          <div class="ribbon"><span id="tag"></span></div>
+          <div class="heading">
+            <h2></h2>
+            <button id="read" aria-label="听讲解" title="听讲解"><i data-icon="audio"></i></button>
+          </div>
+          <p id="rule"></p>
+          <div class="divider"><i></i></div>
+          <div id="mission" aria-live="polite"></div>
+        </section>
+        <footer>
+          <button id="reset"><i data-icon="reset"></i><span>重来</span></button>
+          <button id="angle"><i data-icon="cube"></i><span>俯视</span></button>
+          <button id="hint"><i data-icon="bulb"></i><span>提示</span></button>
+        </footer>
+        <button id="replay" hidden>↻ 回看上一步</button>
+      </aside>
+      <div id="particles"></div>
+      <button id="install" hidden>正在准备离线版</button>
+    </main>
+    <dialog id="panel" class="paper">
+      <button id="close" aria-label="关闭"><i data-icon="close"></i></button>
+      <div id="content"></div>
+    </dialog>
+    <script src="game.js"></script>
+  </body>
+</html>
